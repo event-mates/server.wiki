@@ -1,1 +1,3 @@
-Welcome to the server wiki!
+## API 인터페이스
+### 1. 금액 추천
+### 2. 인사말 추천
